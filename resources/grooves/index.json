@@ -1,0 +1,678 @@
+{
+ "license": "CC0-1.0",
+ "ppq": 480,
+ "grooves": [
+  {
+   "genre": "Rock",
+   "bpm": 120,
+   "num": 4,
+   "den": 4,
+   "parts": [
+    {
+     "name": "Intro",
+     "kind": "intro",
+     "bars": 2,
+     "file": "Rock/Rock - 01 Intro.mid"
+    },
+    {
+     "name": "Verse A",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Rock/Rock - 02 Verse A.mid"
+    },
+    {
+     "name": "Verse B",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Rock/Rock - 03 Verse B.mid"
+    },
+    {
+     "name": "Chorus",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Rock/Rock - 04 Chorus.mid"
+    },
+    {
+     "name": "Fill 1",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Rock/Rock - 05 Fill 1.mid"
+    },
+    {
+     "name": "Fill 2",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Rock/Rock - 06 Fill 2.mid"
+    },
+    {
+     "name": "Fill 3",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Rock/Rock - 07 Fill 3.mid"
+    },
+    {
+     "name": "Ending",
+     "kind": "ending",
+     "bars": 2,
+     "file": "Rock/Rock - 08 Ending.mid"
+    }
+   ]
+  },
+  {
+   "genre": "Pop",
+   "bpm": 104,
+   "num": 4,
+   "den": 4,
+   "parts": [
+    {
+     "name": "Intro",
+     "kind": "intro",
+     "bars": 2,
+     "file": "Pop/Pop - 01 Intro.mid"
+    },
+    {
+     "name": "Verse A",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Pop/Pop - 02 Verse A.mid"
+    },
+    {
+     "name": "Verse B",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Pop/Pop - 03 Verse B.mid"
+    },
+    {
+     "name": "Chorus",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Pop/Pop - 04 Chorus.mid"
+    },
+    {
+     "name": "Fill 1",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Pop/Pop - 05 Fill 1.mid"
+    },
+    {
+     "name": "Fill 2",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Pop/Pop - 06 Fill 2.mid"
+    },
+    {
+     "name": "Fill 3",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Pop/Pop - 07 Fill 3.mid"
+    },
+    {
+     "name": "Ending",
+     "kind": "ending",
+     "bars": 2,
+     "file": "Pop/Pop - 08 Ending.mid"
+    }
+   ]
+  },
+  {
+   "genre": "Reggae",
+   "bpm": 76,
+   "num": 4,
+   "den": 4,
+   "parts": [
+    {
+     "name": "Intro",
+     "kind": "intro",
+     "bars": 2,
+     "file": "Reggae/Reggae - 01 Intro.mid"
+    },
+    {
+     "name": "Verse A",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Reggae/Reggae - 02 Verse A.mid"
+    },
+    {
+     "name": "Verse B",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Reggae/Reggae - 03 Verse B.mid"
+    },
+    {
+     "name": "Chorus",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Reggae/Reggae - 04 Chorus.mid"
+    },
+    {
+     "name": "Fill 1",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Reggae/Reggae - 05 Fill 1.mid"
+    },
+    {
+     "name": "Fill 2",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Reggae/Reggae - 06 Fill 2.mid"
+    },
+    {
+     "name": "Fill 3",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Reggae/Reggae - 07 Fill 3.mid"
+    },
+    {
+     "name": "Ending",
+     "kind": "ending",
+     "bars": 2,
+     "file": "Reggae/Reggae - 08 Ending.mid"
+    }
+   ]
+  },
+  {
+   "genre": "Funk",
+   "bpm": 98,
+   "num": 4,
+   "den": 4,
+   "parts": [
+    {
+     "name": "Intro",
+     "kind": "intro",
+     "bars": 2,
+     "file": "Funk/Funk - 01 Intro.mid"
+    },
+    {
+     "name": "Verse A",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Funk/Funk - 02 Verse A.mid"
+    },
+    {
+     "name": "Verse B",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Funk/Funk - 03 Verse B.mid"
+    },
+    {
+     "name": "Chorus",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Funk/Funk - 04 Chorus.mid"
+    },
+    {
+     "name": "Fill 1",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Funk/Funk - 05 Fill 1.mid"
+    },
+    {
+     "name": "Fill 2",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Funk/Funk - 06 Fill 2.mid"
+    },
+    {
+     "name": "Fill 3",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Funk/Funk - 07 Fill 3.mid"
+    },
+    {
+     "name": "Ending",
+     "kind": "ending",
+     "bars": 2,
+     "file": "Funk/Funk - 08 Ending.mid"
+    }
+   ]
+  },
+  {
+   "genre": "Blues Shuffle",
+   "bpm": 92,
+   "num": 4,
+   "den": 4,
+   "parts": [
+    {
+     "name": "Intro",
+     "kind": "intro",
+     "bars": 2,
+     "file": "Blues Shuffle/Blues Shuffle - 01 Intro.mid"
+    },
+    {
+     "name": "Verse A",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Blues Shuffle/Blues Shuffle - 02 Verse A.mid"
+    },
+    {
+     "name": "Verse B",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Blues Shuffle/Blues Shuffle - 03 Verse B.mid"
+    },
+    {
+     "name": "Chorus",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Blues Shuffle/Blues Shuffle - 04 Chorus.mid"
+    },
+    {
+     "name": "Fill 1",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Blues Shuffle/Blues Shuffle - 05 Fill 1.mid"
+    },
+    {
+     "name": "Fill 2",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Blues Shuffle/Blues Shuffle - 06 Fill 2.mid"
+    },
+    {
+     "name": "Fill 3",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Blues Shuffle/Blues Shuffle - 07 Fill 3.mid"
+    },
+    {
+     "name": "Ending",
+     "kind": "ending",
+     "bars": 2,
+     "file": "Blues Shuffle/Blues Shuffle - 08 Ending.mid"
+    }
+   ]
+  },
+  {
+   "genre": "Jazz Swing",
+   "bpm": 140,
+   "num": 4,
+   "den": 4,
+   "parts": [
+    {
+     "name": "Intro",
+     "kind": "intro",
+     "bars": 2,
+     "file": "Jazz Swing/Jazz Swing - 01 Intro.mid"
+    },
+    {
+     "name": "Verse A",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Jazz Swing/Jazz Swing - 02 Verse A.mid"
+    },
+    {
+     "name": "Verse B",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Jazz Swing/Jazz Swing - 03 Verse B.mid"
+    },
+    {
+     "name": "Chorus",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Jazz Swing/Jazz Swing - 04 Chorus.mid"
+    },
+    {
+     "name": "Fill 1",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Jazz Swing/Jazz Swing - 05 Fill 1.mid"
+    },
+    {
+     "name": "Fill 2",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Jazz Swing/Jazz Swing - 06 Fill 2.mid"
+    },
+    {
+     "name": "Fill 3",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Jazz Swing/Jazz Swing - 07 Fill 3.mid"
+    },
+    {
+     "name": "Ending",
+     "kind": "ending",
+     "bars": 2,
+     "file": "Jazz Swing/Jazz Swing - 08 Ending.mid"
+    }
+   ]
+  },
+  {
+   "genre": "Bossa Nova",
+   "bpm": 132,
+   "num": 4,
+   "den": 4,
+   "parts": [
+    {
+     "name": "Intro",
+     "kind": "intro",
+     "bars": 2,
+     "file": "Bossa Nova/Bossa Nova - 01 Intro.mid"
+    },
+    {
+     "name": "Verse A",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Bossa Nova/Bossa Nova - 02 Verse A.mid"
+    },
+    {
+     "name": "Verse B",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Bossa Nova/Bossa Nova - 03 Verse B.mid"
+    },
+    {
+     "name": "Chorus",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Bossa Nova/Bossa Nova - 04 Chorus.mid"
+    },
+    {
+     "name": "Fill 1",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Bossa Nova/Bossa Nova - 05 Fill 1.mid"
+    },
+    {
+     "name": "Fill 2",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Bossa Nova/Bossa Nova - 06 Fill 2.mid"
+    },
+    {
+     "name": "Fill 3",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Bossa Nova/Bossa Nova - 07 Fill 3.mid"
+    },
+    {
+     "name": "Ending",
+     "kind": "ending",
+     "bars": 2,
+     "file": "Bossa Nova/Bossa Nova - 08 Ending.mid"
+    }
+   ]
+  },
+  {
+   "genre": "Cumbia",
+   "bpm": 94,
+   "num": 4,
+   "den": 4,
+   "parts": [
+    {
+     "name": "Intro",
+     "kind": "intro",
+     "bars": 2,
+     "file": "Cumbia/Cumbia - 01 Intro.mid"
+    },
+    {
+     "name": "Verse A",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Cumbia/Cumbia - 02 Verse A.mid"
+    },
+    {
+     "name": "Verse B",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Cumbia/Cumbia - 03 Verse B.mid"
+    },
+    {
+     "name": "Chorus",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Cumbia/Cumbia - 04 Chorus.mid"
+    },
+    {
+     "name": "Fill 1",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Cumbia/Cumbia - 05 Fill 1.mid"
+    },
+    {
+     "name": "Fill 2",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Cumbia/Cumbia - 06 Fill 2.mid"
+    },
+    {
+     "name": "Fill 3",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Cumbia/Cumbia - 07 Fill 3.mid"
+    },
+    {
+     "name": "Ending",
+     "kind": "ending",
+     "bars": 2,
+     "file": "Cumbia/Cumbia - 08 Ending.mid"
+    }
+   ]
+  },
+  {
+   "genre": "Salsa",
+   "bpm": 180,
+   "num": 4,
+   "den": 4,
+   "parts": [
+    {
+     "name": "Intro",
+     "kind": "intro",
+     "bars": 2,
+     "file": "Salsa/Salsa - 01 Intro.mid"
+    },
+    {
+     "name": "Verse A",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Salsa/Salsa - 02 Verse A.mid"
+    },
+    {
+     "name": "Verse B",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Salsa/Salsa - 03 Verse B.mid"
+    },
+    {
+     "name": "Chorus",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Salsa/Salsa - 04 Chorus.mid"
+    },
+    {
+     "name": "Fill 1",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Salsa/Salsa - 05 Fill 1.mid"
+    },
+    {
+     "name": "Fill 2",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Salsa/Salsa - 06 Fill 2.mid"
+    },
+    {
+     "name": "Fill 3",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Salsa/Salsa - 07 Fill 3.mid"
+    },
+    {
+     "name": "Ending",
+     "kind": "ending",
+     "bars": 2,
+     "file": "Salsa/Salsa - 08 Ending.mid"
+    }
+   ]
+  },
+  {
+   "genre": "Reggaeton",
+   "bpm": 94,
+   "num": 4,
+   "den": 4,
+   "parts": [
+    {
+     "name": "Intro",
+     "kind": "intro",
+     "bars": 2,
+     "file": "Reggaeton/Reggaeton - 01 Intro.mid"
+    },
+    {
+     "name": "Verse A",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Reggaeton/Reggaeton - 02 Verse A.mid"
+    },
+    {
+     "name": "Verse B",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Reggaeton/Reggaeton - 03 Verse B.mid"
+    },
+    {
+     "name": "Chorus",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Reggaeton/Reggaeton - 04 Chorus.mid"
+    },
+    {
+     "name": "Fill 1",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Reggaeton/Reggaeton - 05 Fill 1.mid"
+    },
+    {
+     "name": "Fill 2",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Reggaeton/Reggaeton - 06 Fill 2.mid"
+    },
+    {
+     "name": "Fill 3",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Reggaeton/Reggaeton - 07 Fill 3.mid"
+    },
+    {
+     "name": "Ending",
+     "kind": "ending",
+     "bars": 2,
+     "file": "Reggaeton/Reggaeton - 08 Ending.mid"
+    }
+   ]
+  },
+  {
+   "genre": "Metal",
+   "bpm": 160,
+   "num": 4,
+   "den": 4,
+   "parts": [
+    {
+     "name": "Intro",
+     "kind": "intro",
+     "bars": 2,
+     "file": "Metal/Metal - 01 Intro.mid"
+    },
+    {
+     "name": "Verse A",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Metal/Metal - 02 Verse A.mid"
+    },
+    {
+     "name": "Verse B",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Metal/Metal - 03 Verse B.mid"
+    },
+    {
+     "name": "Chorus",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Metal/Metal - 04 Chorus.mid"
+    },
+    {
+     "name": "Fill 1",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Metal/Metal - 05 Fill 1.mid"
+    },
+    {
+     "name": "Fill 2",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Metal/Metal - 06 Fill 2.mid"
+    },
+    {
+     "name": "Fill 3",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Metal/Metal - 07 Fill 3.mid"
+    },
+    {
+     "name": "Ending",
+     "kind": "ending",
+     "bars": 2,
+     "file": "Metal/Metal - 08 Ending.mid"
+    }
+   ]
+  },
+  {
+   "genre": "Ballad 6-8",
+   "bpm": 58,
+   "num": 6,
+   "den": 8,
+   "parts": [
+    {
+     "name": "Intro",
+     "kind": "intro",
+     "bars": 2,
+     "file": "Ballad 6-8/Ballad 6-8 - 01 Intro.mid"
+    },
+    {
+     "name": "Verse A",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Ballad 6-8/Ballad 6-8 - 02 Verse A.mid"
+    },
+    {
+     "name": "Verse B",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Ballad 6-8/Ballad 6-8 - 03 Verse B.mid"
+    },
+    {
+     "name": "Chorus",
+     "kind": "loop",
+     "bars": 2,
+     "file": "Ballad 6-8/Ballad 6-8 - 04 Chorus.mid"
+    },
+    {
+     "name": "Fill 1",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Ballad 6-8/Ballad 6-8 - 05 Fill 1.mid"
+    },
+    {
+     "name": "Fill 2",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Ballad 6-8/Ballad 6-8 - 06 Fill 2.mid"
+    },
+    {
+     "name": "Fill 3",
+     "kind": "fill",
+     "bars": 1,
+     "file": "Ballad 6-8/Ballad 6-8 - 07 Fill 3.mid"
+    },
+    {
+     "name": "Ending",
+     "kind": "ending",
+     "bars": 2,
+     "file": "Ballad 6-8/Ballad 6-8 - 08 Ending.mid"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+Batería virtual con kits multimicrófono, mezclador por canal y ritmos por género (intro, versos, coro, fills y final). Proyecto personal y educativo.
+
+© 2026 Manuel Camargo.
+
+LICENCIA
+Don - Key Drums es software libre: puedes usarlo, estudiarlo, modificarlo y compartirlo bajo los términos de la GNU Affero General Public License, versión 3 (AGPLv3). Quien distribuya el plugin o una versión modificada debe hacerlo con la misma licencia y entregando el código fuente.
+
+Se distribuye SIN NINGUNA GARANTÍA, ni siquiera la de comerciabilidad o idoneidad para un propósito particular. Consulta la licencia completa para más detalles.
+
+La música que hagas con Don - Key Drums es tuya y no queda sujeta a esta licencia.
+
+Código fuente: github.com/manueljcamargop/Don-Key-Drums
+
+SONIDOS
+• Muldjord Kit por Lars Muldjord (DrumGizmo), licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0). creativecommons.org/licenses/by/4.0
+  Cambios: se le añadió un mapa de canales de mezcla; las notas Re (50), Mi (40) y Sol (43) usan copias afinadas de los toms y la caja originales, y Mib (39) usa el golpe de aro (side stick) original.
+
+RITMOS
+Los ritmos incluidos (Rock, Pop, Reggae, Funk, Blues Shuffle, Jazz Swing, Bossa Nova, Cumbia, Salsa, Reggaeton, Metal y Balada 6/8) son patrones originales escritos para este proyecto y se publican como CC0 1.0: puedes arrastrarlos a tu DAW y usarlos sin restricciones.
+
+COMPONENTES DE TERCEROS
+• JUCE 9 — © Raw Material Software Limited. Usado bajo la licencia AGPLv3. juce.com
+• VST3 SDK — © Steinberg Media Technologies GmbH. Licencia MIT. VST es una marca registrada de Steinberg Media Technologies GmbH.
+• Reverb basada en Freeverb (Jezar at Dreampoint, dominio público), implementada en JUCE.
+• Decodificadores FLAC y Ogg Vorbis incluidos en JUCE (licencias BSD).
+
+Don - Key Drums no está afiliado a Steinberg, Raw Material Software, DrumGizmo ni a los autores de los sonidos.

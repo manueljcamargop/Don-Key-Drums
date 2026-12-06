@@ -1,0 +1,64 @@
+{
+  "name": "Muldjord Kit",
+  "sfz": "DrumGizmo.MuldjordKit-master/DrumGizmo/MuldjordKit/Stereo/DrumGizmo MuldjordKit.sfz",
+  "channels": [
+    {
+      "name": "Kick",
+      "match": "-Kdrum[LR]\\.flac$"
+    },
+    {
+      "name": "Snare",
+      "match": "-Snare_(top|bottom)\\.flac$"
+    },
+    {
+      "name": "Hi-Hat",
+      "match": "-Hihat\\.flac$"
+    },
+    {
+      "name": "Tom 1",
+      "match": "-Tom1\\.flac$"
+    },
+    {
+      "name": "Tom 2",
+      "match": "-Tom[23]\\.flac$"
+    },
+    {
+      "name": "Floor",
+      "match": "-Tom4\\.flac$"
+    },
+    {
+      "name": "Overheads",
+      "match": "-(OH|Ride)[LR]\\.flac$"
+    },
+    {
+      "name": "Room",
+      "match": "-Amb[LR]\\.flac$"
+    }
+  ],
+  "aliases": [
+    {
+      "note": 50,
+      "from": 48,
+      "tune": 300,
+      "comment": "High tom (D): rack tom tuned up"
+    },
+    {
+      "note": 40,
+      "from": 38,
+      "tune": 250,
+      "comment": "Piccolo-style snare (E): snare tuned up"
+    },
+    {
+      "note": 43,
+      "from": 41,
+      "tune": -250,
+      "comment": "Low floor tom (G): floor tuned down"
+    },
+    {
+      "note": 39,
+      "from": 37,
+      "tune": 0,
+      "comment": "Rim click (Eb): snare rim hit with the stick (side stick samples)"
+    }
+  ]
+}

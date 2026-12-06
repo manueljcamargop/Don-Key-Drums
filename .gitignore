@@ -1,0 +1,9 @@
+/build*/
+/test-renders/
+/test-kit/
+.DS_Store
+*.swp
+.vscode/
+.idea/
+/dist/
+/.tools/
