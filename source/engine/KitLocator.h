@@ -35,6 +35,40 @@ struct KitLocator
        #endif
     }
 
+    static juce::File systemKitsFolder()
+    {
+       #if JUCE_MAC
+        return juce::File ("/Library/Application Support/Don - Key Drums/Kits");
+       #elif JUCE_WINDOWS
+        return juce::File::getSpecialLocation (juce::File::commonApplicationDataDirectory)
+                   .getChildFile ("Don - Key Drums/Kits");
+       #else
+        return juce::File ("/usr/share/don-key-drums/kits");
+       #endif
+    }
+
+    static juce::Array<KitEntry> findAllInstalledKits()
+    {
+        juce::Array<KitEntry> kits = findKits (defaultKitsFolder());
+        const auto sysKits = findKits (systemKitsFolder());
+        for (const auto& sk : sysKits)
+        {
+            bool exists = false;
+            for (const auto& k : kits)
+            {
+                if (k.name == sk.name || k.sfz == sk.sfz)
+                {
+                    exists = true;
+                    break;
+                }
+            }
+            if (! exists)
+                kits.add (sk);
+        }
+        std::sort (kits.begin(), kits.end(), [] (const KitEntry& a, const KitEntry& b) { return a.name < b.name; });
+        return kits;
+    }
+
     static juce::Array<KitEntry> findKits (const juce::File& folder)
     {
         juce::Array<KitEntry> kits;

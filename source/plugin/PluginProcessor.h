@@ -45,7 +45,7 @@ public:
     // Kit management (message thread)
     void loadKit (const juce::File& sfz);
     juce::File getKitFile() const;
-    juce::Array<dkd::KitEntry> getInstalledKits() const { return dkd::KitLocator::findKits (dkd::KitLocator::defaultKitsFolder()); }
+    juce::Array<dkd::KitEntry> getInstalledKits() const { return dkd::KitLocator::findAllInstalledKits(); }
 
     struct Status
     {
