@@ -23,6 +23,14 @@ jobs:
       - name: Compilar
         run: cmake --build build --config Release --parallel 4
 
+      - name: Descargar MuldjordKit (FLAC) para instalador Full
+        shell: bash
+        run: |
+          mkdir -p dist_kit/MuldjordKit
+          git clone --depth 1 https://github.com/sfzinstruments/DrumGizmo.MuldjordKit.git dist_kit/MuldjordKit/DrumGizmo.MuldjordKit-master
+          rm -rf dist_kit/MuldjordKit/DrumGizmo.MuldjordKit-master/.git
+          cp packs/muldjord/donkey-kit.json dist_kit/MuldjordKit/donkey-kit.json
+
       - name: Instalador .exe (Inno Setup)
         shell: bash
         run: |
@@ -33,6 +41,7 @@ jobs:
           "$ISCC" //Q "//DAppVersion=$VERSION" \
             "//DVst3Dir=$GITHUB_WORKSPACE\\build\\DonKeyDrums_artefacts\\Release\\VST3" \
             "//DStandaloneDir=$GITHUB_WORKSPACE\\build\\DonKeyDrums_artefacts\\Release\\Standalone" \
+            "//DKitDir=$GITHUB_WORKSPACE\\dist_kit\\MuldjordKit" \
             "//DRootDir=$GITHUB_WORKSPACE" \
             "//DOutputDir=$GITHUB_WORKSPACE\\dist" \
             installer/DonKeyDrums.iss
