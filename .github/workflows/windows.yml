@@ -1,0 +1,45 @@
+name: Windows
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Configurar CMake
+        run: >
+          cmake -B build -G "Visual Studio 17 2022" -A x64
+          -DDKD_BUILD_TESTS=OFF
+          -DCMAKE_MSVC_RUNTIME_LIBRARY=MultiThreaded
+
+      - name: Compilar
+        run: cmake --build build --config Release --parallel 4
+
+      - name: Instalador .exe (Inno Setup)
+        shell: bash
+        run: |
+          VERSION=$(sed -nE 's/^project\(DonKeyDrums VERSION ([0-9.]+).*/\1/p' CMakeLists.txt)
+          ISCC="/c/Program Files (x86)/Inno Setup 6/ISCC.exe"
+          if [ ! -f "$ISCC" ]; then choco install innosetup -y --no-progress; fi
+          mkdir -p dist
+          "$ISCC" //Q "//DAppVersion=$VERSION" \
+            "//DVst3Dir=$GITHUB_WORKSPACE\\build\\DonKeyDrums_artefacts\\Release\\VST3" \
+            "//DStandaloneDir=$GITHUB_WORKSPACE\\build\\DonKeyDrums_artefacts\\Release\\Standalone" \
+            "//DRootDir=$GITHUB_WORKSPACE" \
+            "//DOutputDir=$GITHUB_WORKSPACE\\dist" \
+            installer/DonKeyDrums.iss
+          ls -lh dist
+
+      - name: Subir Instalador Windows
+        uses: actions/upload-artifact@v4
+        with:
+          name: Don-Key-Drums-Windows-x64-Instalador
+          path: dist/*.exe
