@@ -25,10 +25,12 @@ AppId={{7B2E4F12-6C11-4A84-9D08-3B2F61A00110}
 AppName=Don-Key Drums
 AppVersion={#AppVersion}
 AppVerName=Don-Key Drums {#AppVersion} (Full)
-AppPublisher=Manuel Camargo (Don-Key)
+AppPublisher=Don-Key Audio (Manuel Camargo)
 AppPublisherURL=https://github.com/manueljcamargop/Don-Key-Drums
-DefaultDirName={commoncf64}\VST3
+DefaultDirName={commonpf64}\Don-Key\Don-Key Drums
 DisableDirPage=yes
+DirExistsWarning=no
+UsePreviousAppDir=no
 DisableProgramGroupPage=yes
 OutputDir={#OutputDir}
 OutputBaseFilename=Don-Key Drums {#AppVersion} (Windows x64) Instalador
@@ -40,6 +42,10 @@ PrivilegesRequired=admin
 WizardStyle=modern
 UninstallDisplayName=Don-Key Drums {#AppVersion} (VST3 / Standalone)
 UninstallFilesDir={commonpf64}\Don-Key\Don-Key Drums
+VersionInfoCompany=Don-Key Audio
+VersionInfoDescription=Instalador de Don-Key Drums
+VersionInfoProductName=Don-Key Drums
+VersionInfoProductVersion={#AppVersion}
 
 [Languages]
 Name: "spanish"; MessagesFile: "compiler:Languages\Spanish.isl"
