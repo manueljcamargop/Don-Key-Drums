@@ -5,6 +5,9 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   linux:
     runs-on: ubuntu-22.04
@@ -31,6 +34,23 @@ jobs:
           name: DonKeyDrums-linux-x86_64-vst3
           path: "build/DonKeyDrums_artefacts/Release/VST3/Don - Key Drums.vst3"
 
+      - name: Package Linux VST3 tar.gz & SHA-256
+        shell: bash
+        run: |
+          VERSION=$(sed -nE 's/^project\(DonKeyDrums VERSION ([0-9.]+).*/\1/p' CMakeLists.txt)
+          mkdir -p dist-linux
+          TAR_NAME="Don-Key-Drums-${VERSION}-Linux-x64-VST3.tar.gz"
+          tar -czf "dist-linux/${TAR_NAME}" -C "build/DonKeyDrums_artefacts/Release/VST3" "Don - Key Drums.vst3"
+          (cd dist-linux && sha256sum "${TAR_NAME}" > "${TAR_NAME}.sha256")
+          ls -lh dist-linux/
+
+      - name: Upload Linux Release Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: DonKeyDrums-Linux-Release
+          path: dist-linux/
+          if-no-files-found: error
+
   macos:
     runs-on: macos-14
     steps:
@@ -49,3 +69,27 @@ jobs:
         with:
           name: DonKeyDrums-macos-universal-vst3-unsigned
           path: "build/DonKeyDrums_artefacts/Release/VST3/Don - Key Drums.vst3"
+  release-linux:
+    if: always() && startsWith(github.ref, 'refs/tags/v')
+    needs: linux
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download Linux Release files
+        uses: actions/download-artifact@v4
+        with:
+          name: DonKeyDrums-Linux-Release
+          path: release-files
+
+      - name: Publish Linux assets to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if gh release view "$TAG" --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
+            gh release upload "$TAG" release-files/* --repo "${GITHUB_REPOSITORY}" --clobber
+          else
+            gh release create "$TAG" release-files/* \
+              --repo "${GITHUB_REPOSITORY}" \
+              --title "Don-Key Drums ${TAG}" \
+              --generate-notes
+          fi
